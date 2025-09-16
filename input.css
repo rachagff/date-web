@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Kalnia:wght@100..700&family=Playball&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html{
+    @apply bg-yellow-50 scroll-smooth overflow-x-hidden;
+}
+body{
+    @apply bg-white tracking-wide max-w-[1920px] mx-auto overflow-x-hidden;
+}
+
+h1, h2{
+    @apply font-Kalnia text-3xl text-red-500 font-semibold capitalize;
+}
+
+h1{
+    @apply sm:text-4xl md:text-5xl lg:text-6xl;
+}
+
+h2{
+    @apply md:text-5xl sm:text-4xl md:leading-tight lg:text-[40px] xl:text-5xl;
+}
+
+h3{
+    @apply font-Kalnia text-2xl font-bold capitalize ;
+}
+
+h4{
+    @apply text-black text-xl font-Playball font-medium sm:text-4xl md:text-5xl;
+}
+
+p{
+    @apply font-DMSans 
+}
+.nav-link{
+    @apply text-xl font-bold duration-300;
+}
+
+.nav-link:hover,
+.active{
+    @apply text-firstcolor;
+}
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+    @apply text-firstcolor font-bold;
+    font-size: 40px !important;
+}
+
+.flavor__item img{
+    @apply duration-700;
+}
+
+.flavor__item:hover img{
+    @apply scale-110;
+}

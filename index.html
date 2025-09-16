@@ -1,0 +1,473 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--~~~~~~~~~~~~~~~ FAVICON ~~~~~~~~~~~~~~~-->
+ <link rel="shortcut icon" href="assets/images/logoicon.png" type="image/x-icon">
+  <!--~~~~~~~~~~~~~~~ REMIX ICON ~~~~~~~~~~~~~~~-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.min.css"
+   integrity="sha512-MqL4+Io386IOPMKKyplKII0pVW5e+kb+PI/I3N87G3fHIfrgNNsRpzIXEi+0MQC0sR9xZNqZqCYVcC61fL5+Vg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!--~~~~~~~~~~~~~~~ SWIPER ~~~~~~~~~~~~~~~-->
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <!--~~~~~~~~~~~~~~~ OUTPUT.CSS ~~~~~~~~~~~~~~~-->
+  <link href="./output.css" rel="stylesheet">
+  <title>Hoggar-Export-Dates </title>
+
+</head>
+<body>
+    <!--~~~~~~~~~~~~~~~ HEADER ~~~~~~~~~~~~~~~-->
+    <header id="navbar" class="bg-white fixed top-0 left-0 z-10 w-full">
+      <nav class="container flex items-center justify-between h-16 sm:h-20">
+          <!-- hamburger -->
+            <div class="text-xl cursor-pointer sm:text-2xl lg:hidden">
+              <i class="ri-menu-4-line" id="hamburger"></i>
+            </div>
+          <!-- logo -->
+            <img src="assets/images/logo.png" alt="logo" class="w-28 md:w-40">
+          <!-- menu items -->
+            <div id="nav-menu" class="bg-white absolute top-0 left-[-100%] min-h-[80vh] w-full border-b border-emerald-800 px-5 
+            duration-500 ease-out overflow-hidden z-20 md:px-10 md:w-1/2 lg:static lg:border-0 lg:min-h-fit lg:bg-transparent lg:w-auto ">
+               <ul class="flex flex-col items-start gap-8 pt-20 lg:pt-0 lg:flex-row">
+                   <li>
+                    <a href="#home" class="nav-link active">Home</a>
+                  </li>
+
+                   <li>
+                    <a href="#shoppings" class="nav-link">Shop</a>
+                  </li>
+
+                   <li>
+                    <a href="#bestdate" class="nav-link">Dates</a>
+                  </li>
+
+                   <li>
+                    <a href="#blogs" class="nav-link">Blogs</a>
+                  </li>
+               </ul>
+               <div class="text-xl cursor-pointer absolute top-5 right-5 sm:text-2xl lg:hidden">
+                   <i class="ri-close-large-line" id="closeicon"></i>
+               </div>
+               <div class="flex items-center gap-5 text-xl cursor-pointer pt-20 sm:text-2xl lg:hidden">
+                   <i class="ri-search-line"></i>
+                   <i class="ri-user-line"></i>
+
+                   <div class="relative">
+                     <i class="ri-heart-line"></i>
+                     <span class="font-bold absolute top-0 left-4 bg-firstcolor
+                      text-white text-xs w-5 h-5 rounded-full grid place-items-center ">0</span>
+                   </div>
+                
+               </div>
+            </div>
+
+            <div class="flex items-center gap-5 text-xl cursor-pointer sm:text-2xl">
+              <i class="hidden lg:block ri-search-line"></i>
+              <i class="hidden lg:block ri-user-line"></i>
+
+              <div class="relative hidden lg:block">
+                <i class="ri-heart-line"></i>
+                <span class="font-bold absolute top-0 left-4 bg-firstcolor
+                 text-white text-xs w-5 h-5 rounded-full grid place-items-center ">0</span>
+              </div>
+              <div class="relative">
+                <i class="ri-shopping-cart-line"></i>
+                <span class="font-bold absolute top-0 left-4 bg-firstcolor
+                 text-white text-xs w-5 h-5 rounded-full grid place-items-center ">0</span>
+              </div>
+           </div>
+      </nav>
+       
+    </header>
+
+    <!--~~~~~~~~~~~~~~~ HERO ~~~~~~~~~~~~~~~-->
+    <section id="home" class="relative bg-orange-300 text-center pt-32 pb-5 px-4 lg:pt-44">
+
+      <div class="hero_top md:space-y-5 mt-3">
+         <h4>
+            Order Your best Dates
+         </h4>
+
+         <h1 class="leading-5" > 
+            our delicious dates
+         </h1>
+
+         <h1 class="leading-5" > 
+            is waiting for you 
+         </h1>
+      </div>
+
+      <div class="relative mt-8 max-w-sm mx-auto md:max-w-md md:mt-12 lg:max-w-4xl xl:max-w-xl">
+
+         <img src="assets/images/hero.png" alt="hero image" class="hero_image w-full">
+         
+      </div>
+      <div class="hidden lg:block">
+          <img src="assets/images/leaf_1.png" alt="leaf_1 image"
+           class="hero_leaf_1 w-32 absolute top-40 right-20 xl:right-40">
+          <img src="assets/images/leaf_1.png" alt="leaf_1 image"
+           class="hero_leaf_2 w-32 absolute bottom-32 left-20 rotate-180 xl:left-40">
+          <img src="assets/images/leaf_2.png" alt="leaf_2 image"
+           class="hero_leaf_3 w-28 absolute top-32 left-20 blur-[1px] xl:left-40">
+          <img src="assets/images/leaf_2.png" alt="leaf_2 image" 
+          class="hero_leaf_4 w-28 absolute bottom-32 right-20 blur-[1px] -rotate-90 xl:right-40">
+      </div>
+    </section>
+
+    <!--~~~~~~~~~~~~~~~ FEATURED-INFO ~~~~~~~~~~~~~~~-->
+    <section class="container py-20 grid grid-cols-1 gap-10 lg:grid-cols-2 lg:gap-20 xl:gap-32">
+       <div class="feature_left flex flex-col gap-5 items-center text-center border-b-2 border-firstcolor
+        pb-10 md:flex-row md:items-start md:text-start md:gap-10 ">
+           <h2 class="min-w-max">
+            Dates <br>
+            Import <br>
+            Service
+           </h2>
+           <div class="md:mt-3">
+              <p class="mb-5">We have this service in our online store,
+                 where we make it easy for you to import any type of dates
+                  from around the world, such as Ajwa, Rotana, 
+                and others. Register with us and let us facilitate
+                 your journey a thousand steps at a time, with us,
+                  to flourish the world of dates from the world to Algeria. </p>
+              <a href="#" class="font-semibold border-b border-black pb-1 hover:text-firstcolor hover:border-firstcolor duration-300">Read More</a>
+           </div>
+       </div>
+       <div class="feature_right flex flex-col gap-5 items-center text-center border-b-2 border-firstcolor
+        pb-10 md:flex-row md:items-start md:text-start md:gap-10">
+        <h2 class="min-w-max">
+          Dates <br>
+          Export <br>
+          Service
+        </h2>
+        <div class="md:mt-3">
+           <p class="mb-5">We have this service in our online store, where we make
+             it easy for you to export any type of Algerian dates, such as Deglet Nour and others. 
+            Register with us and let us facilitate your journey a thousand steps 
+            at a time, with us, to flourish the world of dates from Algeria to the world.</p>
+           <a href="#" class="font-semibold border-b border-black pb-1 hover:text-firstcolor hover:border-firstcolor duration-300">Read More</a>
+        </div>
+       </div>
+       
+    </section>
+    
+    <!--~~~~~~~~~~~~~~~ PROMO ~~~~~~~~~~~~~~~-->
+    <section class="relative bg-[url('assets/images/promo_bg2.jpg')] bg-cover bg-top pt-44
+     pb-0 md:pt-44 ">
+       <div class="container grid grid-cols-1 gap-10 lg:grid-cols-2">
+           <div class="promo_content flex flex-col gap-10">
+               <h2 class="text-black">We are always near to your with fresh and best dates</h2>
+               
+
+               <ul class="space-y-5 pl-5 md:pl-10">
+                  <li class="flex items-center gap-5 cursor-pointer">
+                     <i class="ri-snowflake-line text-3xl text-firstcolor xl:text-4xl"></i>
+                     <p class="text-xl font-Kalnia font-medium hover:text-firstcolor duration-300 xl:text-2xl">Reliable Frozen Shipping</p>
+                  </li>
+                  <li class="flex items-center gap-5 cursor-pointer">
+                    <i class="ri-truck-line text-3xl text-firstcolor xl:text-4xl"></i>
+                    <p class="text-xl font-Kalnia font-medium hover:text-firstcolor duration-300 xl:text-2xl">Affordable Flat-Rate Shipping Nationwide</p>
+                  </li>
+                  <li class="flex items-center gap-5 cursor-pointer">
+                    <i class="ri-box-3-line text-3xl text-firstcolor xl:text-4xl"></i>
+                    <p class="text-xl font-Kalnia font-medium hover:text-firstcolor duration-300 xl:text-2xl">Picture-Perfect Unboxing</p>
+                  </li>
+                  <li class="pt-5 xl:-mt-10">
+                      <button class="bg-white font-semibold px-5 py-2 rounded-full hover:bg-firstcolor
+                       hover:text-white duration-300 ">View More <i class="ri-arrow-right-line"></i></button>
+                  </li>
+               </ul>
+           </div>
+            <img src="assets/images/promo_1.png" alt="promo image" 
+            class="promo_image w-full mx-auto md:w-[80%] lg:w-full xl:-mt-20">
+       </div>
+
+    </section>
+    
+    <!--~~~~~~~~~~~~~~~ SHOP ~~~~~~~~~~~~~~~-->
+    <section id="shoppings" class="py-20">
+       <h2 class="text-center">Explore Our Flavor</h2>
+       <div class="swiper">
+          <div class="swiper-wrapper mt-8 ">
+            <!-- slide 01 -->
+              <div class="swiper-slide">
+                  <img src="assets/images/product-1.jpg" alt="product_1 image" 
+                  class="w-full">
+
+                  <div class="mx-3">
+                      <h3 class="text-xl font-bold mt-4">Sorbet Street Treats</h3>
+                      <div class="mt-2">
+                          <i class="ri-star-fill text-yellow-300"></i>
+                          <i class="ri-star-fill text-yellow-300"></i>
+                          <i class="ri-star-fill text-yellow-300"></i>
+                          <i class="ri-star-fill text-yellow-300"></i>
+                          <i class="ri-star-fill text-yellow-300"></i>
+                          <span class="text-gray-500 ml-7">0 review</span>
+                      </div>
+                      <p class="mt-2 text-gray-600">12.00 DZD</p>
+                  </div>
+              </div>
+              
+            <!-- slide 02 -->
+              <div class="swiper-slide">
+                <img src="assets/images/product-2.jpg" alt="product_2 image" 
+                class="w-full">
+
+                <div class="mx-3">
+                    <h3 class="text-xl font-bold mt-4">Darkest Chocolate</h3>
+                    <div class="mt-2">
+                        <i class="ri-star-fill text-yellow-300"></i>
+                        <i class="ri-star-fill text-yellow-300"></i>
+                        <i class="ri-star-fill text-yellow-300"></i>
+                        <i class="ri-star-fill text-yellow-300"></i>
+                        <i class="ri-star-fill text-yellow-300"></i>
+                        <span class="text-gray-500 ml-7">9 review</span>
+                    </div>
+                    <p class="mt-2 text-gray-600">14.00 DZD</p>
+                </div>
+              </div>
+            
+            <!-- slide 03 -->
+              <div class="swiper-slide">
+                  <img src="assets/images/product-3.jpg" alt="product_3 image" 
+                  class="w-full">
+  
+                  <div class="mx-3">
+                      <h3 class="text-xl font-bold mt-4">Blackout Chocolate Cake</h3>
+                      <div class="mt-2">
+                          <i class="ri-star-fill text-yellow-300"></i>
+                          <i class="ri-star-fill text-yellow-300"></i>
+                          <i class="ri-star-fill text-yellow-300"></i>
+                          <i class="ri-star-fill text-yellow-300"></i>
+                          <i class="ri-star-fill text-yellow-300"></i>
+                          <span class="text-gray-500 ml-7">7 review</span>
+                      </div>
+                      <p class="mt-2 text-gray-600">17.00 DZD</p>
+                  </div>
+              </div>
+
+            <!-- slide 04 -->
+              <div class="swiper-slide">
+                <img src="assets/images/product-4.jpg" alt="product_4 image" 
+                class="w-full">
+
+                <div class="mx-3">
+                    <h3 class="text-xl font-bold mt-4">Sunshine</h3>
+                    <div class="mt-2">
+                        <i class="ri-star-fill text-yellow-300"></i>
+                        <i class="ri-star-fill text-yellow-300"></i>
+                        <i class="ri-star-fill text-yellow-300"></i>
+                        <i class="ri-star-fill text-yellow-300"></i>
+                        <i class="ri-star-fill text-yellow-300"></i>
+                        <span class="text-gray-500 ml-7">10 review</span>
+                    </div>
+                    <p class="mt-2  text-gray-600">10.00 DZD</p>
+                </div>
+             </div> 
+            
+            <!-- slide 05 -->
+            <div class="swiper-slide">
+              <img src="assets/images/product-5.jpg" alt="product_5 image" 
+              class="w-full">
+
+              <div class="mx-3">
+                  <h3 class="text-xl font-bold mt-4">Sunshine</h3>
+                  <div class="mt-2">
+                      <i class="ri-star-fill text-yellow-300"></i>
+                      <i class="ri-star-fill text-yellow-300"></i>
+                      <i class="ri-star-fill text-yellow-300"></i>
+                      <i class="ri-star-fill text-yellow-300"></i>
+                      <i class="ri-star-fill text-yellow-300"></i>
+                      <span class="text-gray-500 ml-7">1 review</span>
+                  </div>
+                  <p class="mt-2 text-gray-600">9.00 DZD</p>
+              </div>
+            </div> 
+          </div>
+          <!-- If we need navigation buttons -->
+           <div class="swiper-button-prev"></div>
+           <div class="swiper-button-next"></div>
+       </div>
+    </section>
+    
+    <!--~~~~~~~~~~~~~~~ SEASONAL-PROMO ~~~~~~~~~~~~~~~-->
+    <section class="pt-2 grid grid-cols-1 sm:grid-cols-3 ">
+       <div class="relative overflow-hidden">
+          <img src="assets/images/seasonal-promo_1.jpg" alt="image promo 01" 
+          class="w-full hover:scale-110 duration-700">
+          <div class="absolute top-10 left-1/2 transform -translate-x-1/2 text-center pointer-events-none">
+              <h2 class="lowercase font-Playball text-white">hello</h2>
+              <h2 class="uppercase text-white ">Summer!</h2>
+          </div>
+       </div>
+
+       <div class="relative overflow-hidden">
+           <img src="assets/images/seasonal-promo_2.jpg" alt="image promo 02" class="w-full hover:scale-110 duration-700">
+
+           <div class="absolute top-1/2 left-1/4 pointer-events-none">
+              <div class="relative">
+                 <img src="assets/images/scalloped.svg" alt="scalloped image" class="w-24 lg:w-32">
+                 <p class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-3xl
+                 font-bold font-Playball text-white lg:text-4xl">-32%</p>
+              </div>
+           </div>
+       </div>
+
+       <div class="relative overflow-hidden">
+          <img src="assets/images/seasonal-promo_3.jpg" alt="image promo 03" class="w-full hover:scale-110 duration-700">
+
+          <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 text-center pointer-events-none">
+             <h2 class="uppercase text-white">creamy</h2>
+             <h2 class="lowercase font-Playball text-white">Enjoy</h2>
+          </div>
+       </div>
+    </section>
+
+    <!--~~~~~~~~~~~~~~~ FLAVOR-INFO ~~~~~~~~~~~~~~~-->
+    <section class="container py-12" id="bestdate">
+      <h2 class="flavor__item text-center my-5">Best Our Dattes</h2>
+
+       <div class="grid grid-cols-1 place-items-center gap-y-10 sm:grid-cols-2 
+       sm:gap-y-0 sm:gap-x-10 lg:grid-cols-4 ">
+            <!-- item 01 -->
+             <div class="flavor__item max-w-sm bg-cardcolor_1 py-10 px-6 text-center space-y-5 ">
+                <figure class="w-full rounded-full border-[5px] border-white overflow-hidden ">
+                   <img src="assets/images/flavor_image-1.jpg" alt="flavor image" class="w-full">
+                </figure>
+                <h3>Deglet Noor Dates</h3>
+                <p class="font-medium capitalize">Deglet Nour dates are one of the most popular dried dates, characterized by their translucent golden color and mild flavor.
+                   This type of date is a favorite in North Africa, especially in Tunisia and Algeria.</p>
+                <button class="bg-white h-12 w-12 rounded-full text-2xl hover:bg-firstcolor hover:text-white duration-300">
+                  <i class="ri-arrow-right-s-line"></i>
+                </button>
+             </div>
+            <!-- item 02 -->
+             <div class="flavor__item max-w-sm bg-cardcolor_2 py-10 px-6 text-center space-y-5 sm:mt-20 lg:mt-40">
+      <figure class="w-full rounded-full border-[5px] border-white overflow-hidden ">
+         <img src="assets/images/flavor_image-2.jpg" alt="flavor image" class="w-full">
+      </figure>
+      <h3>Medjool Dates</h3>
+      <p class="font-medium capitalize">are known for their large size and deliciously sweet flavor. They are considered one of the most popular types of dates in the world.
+         They are characterized by their dark color and soft texture, and contain a high percentage of natural sugars.</p>
+      <button class="bg-white h-12 w-12 rounded-full text-2xl hover:bg-firstcolor hover:text-white duration-300">
+        <i class="ri-arrow-right-s-line"></i>
+      </button>
+             </div>
+            <!-- item 03 -->
+             <div class="flavor__item max-w-sm bg-cardcolor_3 py-10 px-6 text-center space-y-5 ">
+                <figure class="w-full rounded-full border-[5px] border-white overflow-hidden ">
+                   <img src="assets/images/flavor_image-3.jpg" alt="flavor image" class="w-full">
+                </figure>
+                <h3>Ajwa Dates</h3>
+                <p class="font-medium capitalize">are distinguished by their rich and distinctive flavor and soft texture. 
+                  This type is famous in the Kingdom of Saudi Arabia, especially in Medina. Ajwa dates are considered one of the blessed dates.</p>
+                <button class="bg-white h-12 w-12 rounded-full text-2xl hover:bg-firstcolor hover:text-white duration-300">
+                  <i class="ri-arrow-right-s-line"></i>
+                </button>
+             </div>
+
+            <!-- item 04 -->
+             <div class="flavor__item max-w-sm bg-cardcolor_4 py-10 px-6 text-center space-y-5 sm:mt-20 lg:mt-40">
+                <figure class="w-full rounded-full border-[5px] border-white overflow-hidden ">
+                   <img src="assets/images/flavor_image-4.jpg" alt="flavor image" class="w-full">
+                </figure>
+                <h3>Anbara Dates</h3>
+                <p class="font-medium capitalize"> are considered a luxury date, and are known for their large size and dark color. 
+                  They are characterized by their fleshy texture and rich flavor. They are usually used on special occasions and are considered an excellent date.
+                </p>
+                <button class="bg-white h-12 w-12 rounded-full text-2xl hover:bg-firstcolor hover:text-white duration-300">
+                  <i class="ri-arrow-right-s-line"></i>
+                </button>
+             </div>
+       </div>
+
+    </section>
+    
+    <!--~~~~~~~~~~~~~~~ BLOGS ~~~~~~~~~~~~~~~-->
+    <section id="blogs" class="container py-20">
+       <div class="blog-top text-center pb-12">
+          <h4>Our Blogs</h4>
+          <h2 class="mt-3">Flavorful Upgrade</h2>
+       </div>
+
+       <div class="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-3">
+          <!-- card 01 blog -->
+          <div class="blog-item relative overflow-hidden">
+             <img src="assets/images/blog_1.png" alt="blog image" class="w-full hover:scale-110 duration-700">
+             <div>
+               <div class="flex items-center gap-5 py-5">
+                  <p class="uppercase cursor-pointer hover:text-firstcolor">Business Tips</p>
+                  <p class="text-firstcolor">-</p>
+                  <p class="text-firstcolor cursor-pointer ">April 3, 2024</p>
+               </div>
+               <h3 class="hover:text-firstcolor cursor-pointer font-medium">Trending Ice Cream Flavors for This Year</h3>
+             </div>
+          </div>
+          <!-- card 02 blog -->
+          <div class="blog-item relative overflow-hidden">
+            <img src="assets/images/blog_2.png" alt="blog image" class="w-full hover:scale-110 duration-700">
+            <div>
+              <div class="flex items-center gap-5 py-5">
+                 <p class="uppercase cursor-pointer hover:text-firstcolor">Business Tips</p>
+                 <p class="text-firstcolor">-</p>
+                 <p class="text-firstcolor cursor-pointer ">April 3, 2025</p>
+              </div>
+              <h3 class="hover:text-firstcolor cursor-pointer font-medium">The Skill of Making Gourmet Ice Cream</h3>
+            </div>
+          </div>
+          <!-- card 03 blog -->
+          <div class="blog-item relative overflow-hidden">
+            <img src="assets/images/blog_3.png" alt="blog image" class="w-full hover:scale-110 duration-700">
+            <div>
+              <div class="flex items-center gap-5 py-5">
+                 <p class="uppercase cursor-pointer hover:text-firstcolor">Business Tips</p>
+                 <p class="text-firstcolor">-</p>
+                 <p class="text-firstcolor cursor-pointer ">April 3, 2025</p>
+              </div>
+              <h3 class="hover:text-firstcolor cursor-pointer font-medium">Ice Cream Trends to Increase Revenue</h3>
+            </div>
+          </div>
+
+          
+       </div>
+      <div class="blog-btn text-center py-12 ">
+         <a href="blog.html" class="py-3 px-10 bg-firstcolor text-white rounded-full cursor-pointer">
+            Read More
+         </a>
+      </div>
+    </section>
+
+    <!--~~~~~~~~~~~~~~~ NEWSLETTER ~~~~~~~~~~~~~~~-->
+    <footer class="bg-black text-white">
+       <div class="newsletter container max-w-3xl py-20 space-y-5 text-center lg:space-y-10">
+           <h2 class="text-3xl">Sign up to our newsletter!</h2>
+           <p class="text-xl">Stay Updated on New Flavors and More</p>
+           <div class="relative">
+              <input type="text" placeholder="Your E-mail..." class="p-5 pr-40 rounded-full w-full text-black
+              outline-none lg:text-lg lg:pr-52">
+              <button class="absolute top-1 right-2 bg-firstcolor px-5 py-4 rounded-full
+              lg:text-lg lg:px-10">Subscribe</button>
+           </div>
+
+           <p class="text-2xl">© 2025 All rights reserved by ♥ Racha Gff.</p>
+       </div>
+
+    </footer>
+
+    <!--~~~~~~~~~~~~~~~ SCROLL UP ~~~~~~~~~~~~~~~-->
+
+    <a href="#" class="fixed right-4 -bottom-1/2 text-white bg-firstcolor p-2
+    rounded-md uppercase hover:-translate-y-1 duration-300 cursor-pointer z-50" id="scroll-up">Top</a>
+
+
+    <!--~~~~~~~~~~ SWIPER.JS ~~~~~~~~~~-->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!--~~~~~~~~~~ SCROLLREVEAL ~~~~~~~~~~-->
+    <script src="assets/js/scrollreveal.min.js"></script>
+
+    <!--~~~~~~~~~~ MAIN.JS ~~~~~~~~~~-->
+    <script src="main.js"></script>
+</body>
+</html>
